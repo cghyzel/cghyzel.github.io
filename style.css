@@ -41,7 +41,11 @@ ul, ol { list-style: none; margin: 0; padding: 0; }
 main { max-width: 720px; margin: 0 auto; padding: 0 16px; } /* R-46, R-13 */
 
 @media (min-width: 900px) {
-  .layout { display: grid; grid-template-columns: 240px 1fr; }
+  /* Pin both cells: browser extensions often inject elements into <body>, and auto-placement would
+     push <main> into a second row, one screen down. */
+  .layout { display: grid; grid-template-columns: 240px 1fr; grid-template-rows: auto; align-items: start; }
+  .layout > .sidebar { grid-column: 1; grid-row: 1; }
+  .layout > main { grid-column: 2; grid-row: 1; }
   .sidebar {
     position: sticky; top: 0; height: 100vh; overflow-y: auto;
     display: block; padding: 28px 22px; border-bottom: none; border-right: 1px solid var(--line);

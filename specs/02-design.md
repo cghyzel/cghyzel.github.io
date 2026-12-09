@@ -74,7 +74,8 @@ Dark values switch on `prefers-color-scheme: dark` (R-15). `--link` is a seal-re
 - Chinese text (`.kai`, e.g. 每日成语): `"KaiTi", "STKaiti", "Kaiti SC", "AR PL UKai CN", "Noto Serif SC", serif`.
 
 ## Components
-- **Sidebar** (`.sidebar`): ≥ 900px it's sticky full-height with a 1px `--line` right border and `--card` background;
+- **Sidebar** (`.sidebar`): ≥ 900px the sidebar and `main` are pinned to grid row 1, columns 1 and 2, so elements that
+  browser extensions inject into `<body>` can't push `main` down a screen. It's sticky full-height with a 1px `--line` right border and `--card` background;
   the brand (links to `index.html`), a `--line` rule, then Home and Resume as a vertical list; the current page
   (`aria-current="page"`) is bold `--link` on a `--paper` background (R-48). Below 900px it's a top bar with a 2px
   `--seal` bottom border and the two links inline.

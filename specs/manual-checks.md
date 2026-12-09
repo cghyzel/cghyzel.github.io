@@ -34,6 +34,6 @@ Open `index.html` in a browser (light theme, desktop width) unless the check say
 | R-40 | `resume.html` exists and looks like the homepage (sidebar, palette, fonts). | [x] |
 | R-43 | `grep -i "mailto\|@\|phone" resume.html` finds no contact details. | [x] |
 | R-44 | Print `resume.html` (Edge headless `--print-to-pdf`, US Letter): no sidebar or footer, black on white, two pages, no section heading left at the bottom of a page. | [x] |
-| R-46 | At 1280px the main column is ≤ 720px, beside the sidebar; at 375px it fills the width with 16px padding. | [x] |
+| R-46 | At 1280px the main column is ≤ 720px, beside the sidebar; at 375px it fills the width with 16px padding. Still true after `document.body.prepend(document.createElement('div'))` (what browser extensions do). | [x] |
 | R-49 | Resume sections in order (experience newest first, education, writing, skills); no locations, Sqrrl marked "Acquired by AWS"; every line traceable to LinkedIn, the 2024 resume or the owner's own words; no certifications. | [x] |
 | R-48 | Both pages: sidebar (top bar on phones) has the name, then Home and Resume links; the current page's link is highlighted (`aria-current=\"page\"`); no section links; no Resume button in the footer. | [x] |

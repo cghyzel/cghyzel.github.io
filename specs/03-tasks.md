@@ -31,6 +31,7 @@ The decisions behind v1, as they stand. Earlier versions of these choices are in
 | Look | Bold system sans headings, mono metadata, KaiTi only for Chinese text; no web fonts | Clean and fast. |
 | Look | Layout inspired by taniarascia.com: sidebar, timeline, card grid, pills | Owner's pick after comparing example portfolios. Patterns only; see "Inspiration" in `02-design.md`. |
 | Layout | Sidebar holds the name plus Home and Resume links; no links to sections within a page (R-48) | Two pages, so page links belong with the name. |
+| Layout | Sidebar and main are pinned to their grid cells | Fix after launch: in Chrome, an extension injecting an element into `<body>` pushed the text one screen down. |
 | Layout | Same footer on every page: LinkedIn and GitHub buttons, © and Source (R-38) | Owner's request. |
 | Privacy | No email, phone number or street address anywhere on the site (R-38, R-43); the 2024 resume's contact details are not used | Avoids spam; LinkedIn lets people reach the owner. |
 | Homepage | No job-title line under the name; bio in the owner's words: "Husband, dad, polyglot, and engineer. Christian. Go Dawgs!" (R-30, R-31) | Owner's choice. |
