@@ -11,9 +11,9 @@ Work top to bottom. A task is done when its checks in `manual-checks.md` pass an
 - [x] T-06 `favicon.svg`, `.nojekyll`, `.gitignore`, `README.md` — R-23, R-24
 - [x] T-07 Walk `manual-checks.md`: 1280px, 768px, 375px, light and dark, print
 
-## Publish
-- [ ] T-08 Create public repo `cghyzel/cghyzel.github.io`, push `main`, enable Pages from `main` / root — R-24
-- [ ] T-09 Check the live site and that `/meiri-chengyu/` still loads — R-25
+## Publish — live 2026-12-09 at https://cghyzel.github.io/
+- [x] T-08 Create public repo `cghyzel/cghyzel.github.io`, push `main`, enable Pages from `main` / root — R-24
+- [x] T-09 Check the live site and that `/meiri-chengyu/` still loads — R-25
 
 ## Later
 - [ ] T-10 Add the other portfolio projects — R-03

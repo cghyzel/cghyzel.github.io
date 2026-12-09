@@ -22,8 +22,8 @@ Open `index.html` in a browser (light theme, desktop width) unless the check say
 | R-21 | `<html lang>`, `<title>`, meta description, meta viewport present. | [x] |
 | R-22 | `og:title`, `og:description`, `og:url`, `og:type` present. | [x] |
 | R-23 | Favicon shows in the tab. | [x] |
-| R-24 | Repo has `index.html` at the root of `main`; Pages source is `main` / root; no workflow. | [ ] |
-| R-25 | After publishing, `https://cghyzel.github.io/meiri-chengyu/` still loads. | [ ] |
+| R-24 | Repo has `index.html` at the root of `main`; Pages source is `main` / root; no workflow. | [x] |
+| R-25 | After publishing, `https://cghyzel.github.io/meiri-chengyu/` still loads. | [x] |
 | R-28 | Every project card shows a year. | [x] |
 | R-29 | Cards: one column at 375px, two or more at 768px and 1280px. | [x] |
 | R-30 | Name is the first thing in the main column; no job-title line on the page, in `<title>` or `og:title`. | [x] |
