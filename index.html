@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Chris Ghyzel</title>
+  <meta name="description" content="Chris Ghyzel: career, projects, writing and resume.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://cghyzel.github.io/">
+  <meta property="og:title" content="Chris Ghyzel">
+  <meta property="og:description" content="Career, projects, writing and resume.">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body class="layout">
+  <header class="sidebar">
+    <a class="brand" href="index.html">
+      <img src="favicon.svg" alt="" width="28" height="28">
+      <span>Chris Ghyzel</span>
+    </a>
+    <nav aria-label="Pages">
+      <ul>
+        <li><a href="index.html" aria-current="page">Home</a></li>
+        <li><a href="resume.html">Resume</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <section id="about" aria-labelledby="about-h">
+      <h1 id="about-h">Chris Ghyzel</h1>
+      <p class="bio">Husband, dad, polyglot, and engineer. Christian. Go Dawgs!</p>
+    </section>
+
+    <section id="timeline" aria-labelledby="timeline-h">
+      <h2 id="timeline-h">Timeline</h2>
+      <!-- One <li> per career phase, oldest first (R-33, R-34). Links inside the text are optional. -->
+      <ol class="timeline">
+        <li><span class="when">2011–2015</span> <p><strong>CS student at the University of Georgia</strong>: BS in Computer Science, magna cum laude; president of the ACM student chapter.</p></li>
+        <li><span class="when">2015–2021</span> <p><strong>Professional services</strong> at Teradata, Sqrrl, then AWS; worked my way up from Big Data Consultant to Machine Learning Engineer. Along the way I led development of <a href="https://github.com/awslabs/python-deequ">PyDeequ</a> and wrote about data quality and ML.</p></li>
+        <li><span class="when">2021–now</span> <p><strong>Solutions Architect and TAM</strong> at data and ML startups, working directly with customers on analytics and machine learning. Now a Senior Solutions Architect at LinearB, helping enterprise engineering teams measure and improve how they deliver software, including adopting AI.</p></li>
+      </ol>
+    </section>
+
+    <section id="projects" aria-labelledby="projects-h">
+      <div class="section-head">
+        <h2 id="projects-h">Projects</h2>
+        <a class="pill" href="https://github.com/cghyzel?tab=repositories">All on GitHub</a>
+      </div>
+      <ul class="cards">
+        <li class="card">
+          <span class="year">2026</span>
+          <h3><a href="https://cghyzel.github.io/meiri-chengyu/"><span lang="zh-Hans" class="kai">每日成语</span> Daily Idiom</a></h3>
+          <p>A daily puzzle for practising written Chinese: guess the four-character idiom, with feedback on the characters' components.</p>
+          <ul class="chips" aria-label="Technologies">
+            <li>TypeScript</li><li>Vite</li><li>PWA</li>
+          </ul>
+          <p class="card-links">
+            <a href="https://cghyzel.github.io/meiri-chengyu/">Play</a>
+            <a href="https://github.com/cghyzel/meiri-chengyu">Source</a>
+          </p>
+        </li>
+        <!-- TODO: copy this block for each project (R-03, R-28). Drop the first link if there's no live site.
+        <li class="card">
+          <span class="year">[YYYY]</span>
+          <h3><a href="[https://live-or-repo-url]">[Project name]</a></h3>
+          <p>[One-sentence description.]</p>
+          <ul class="chips" aria-label="Technologies">
+            <li>[Tech]</li><li>[Tech]</li>
+          </ul>
+          <p class="card-links">
+            <a href="[https://live-url]">Demo</a>
+            <a href="[https://github.com/cghyzel/repo]">Source</a>
+          </p>
+        </li>
+        -->
+      </ul>
+    </section>
+
+    <section id="writing" aria-labelledby="writing-h">
+      <h2 id="writing-h">Writing</h2>
+      <ul class="posts">
+        <!-- One <li class="post"> per post, newest first (R-05) -->
+        <li class="post">
+          <a href="https://aws.amazon.com/blogs/big-data/testing-data-quality-at-scale-with-pydeequ/">Testing data quality at scale with PyDeequ</a>
+          <span class="meta">AWS Big Data Blog · 2020</span>
+        </li>
+        <li class="post">
+          <a href="https://aws.amazon.com/blogs/machine-learning/exploring-images-on-social-media-using-amazon-rekognition-and-amazon-athena/">Exploring images on social media using Amazon Rekognition and Amazon Athena</a>
+          <span class="meta">AWS Machine Learning Blog · 2019</span>
+        </li>
+        <li class="post">
+          <a href="https://aws.amazon.com/blogs/machine-learning/easily-perform-bulk-label-quality-assurance-using-amazon-sagemaker-ground-truth/">Easily perform bulk label quality assurance using Amazon SageMaker Ground Truth</a>
+          <span class="meta">AWS Machine Learning Blog · 2019</span>
+        </li>
+      </ul>
+    </section>
+
+    <footer class="site-footer">
+      <ul class="social" aria-label="Profiles">
+        <li><a class="social-btn" href="https://www.linkedin.com/in/cghyzel/">
+          <svg aria-hidden="true" viewBox="0 0 24 24" width="18" height="18"><rect x="3" y="3" width="18" height="18" rx="3" fill="none" stroke="currentColor" stroke-width="2"/><path d="M8 10.5V16M8 7.6v.1M11.5 16v-3.2c0-1.4 1-2.3 2.2-2.3s2.3.9 2.3 2.3V16M11.5 10.5V16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+          LinkedIn</a></li>
+        <li><a class="social-btn" href="https://github.com/cghyzel">
+          <svg aria-hidden="true" viewBox="0 0 24 24" width="18" height="18"><path d="M8.5 8 4.5 12l4 4M15.5 8l4 4-4 4" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          GitHub</a></li>
+      </ul>
+      <nav aria-label="Footer">
+        <span>© 2026 Chris Ghyzel</span>
+        <a href="https://github.com/cghyzel/cghyzel.github.io">Source</a>
+      </nav>
+    </footer>
+  </main>
+</body>
+</html>

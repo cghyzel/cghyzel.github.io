@@ -1,0 +1,2 @@
+# Resume PDFs are printed on demand (Ctrl+P on resume.html), not kept in the repo.
+*.pdf
