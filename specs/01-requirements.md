@@ -20,6 +20,8 @@ Keywords: **THE SITE SHALL** (always), **WHEN** (event), **WHILE** (state), **IF
 - **R-31** THE SITE SHALL show a short bio of at most 40 words below the name.
 - **R-33** THE SITE SHALL have a Timeline section of career phases (not one entry per employer); each entry has a year range, a bold phase name and at most two sentences, with optional links.
 - **R-34** THE SITE SHALL list timeline entries oldest first.
+- **R-50** WHERE a project has a demo clip, THE SITE SHALL show it as an animated image at the top of its card, with
+  alt text describing what the clip shows; WHILE the visitor prefers reduced motion, a still image instead.
 - **R-38** Every page SHALL show the same footer: contact buttons, each with an icon and a text label, for LinkedIn
   (`linkedin.com/in/cghyzel`) and GitHub (`github.com/cghyzel`), then © and a Source link. No email address anywhere
   on the site. No Contact section.

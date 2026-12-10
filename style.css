@@ -83,6 +83,9 @@ h3 { font-size: 1.05rem; font-weight: 700; margin: 2px 0 6px; }
 .cards { display: grid; grid-template-columns: repeat(auto-fill, minmax(220px, 1fr)); gap: 14px; }
 .card { display: flex; flex-direction: column; padding: 14px 16px; background: var(--card); border: 1px solid var(--line); border-radius: 8px; }
 .card:hover, .card:focus-within { border-color: var(--seal); }
+/* demo clip on top of a card (R-50): full card width, flush with the card's top edge */
+.card .shot { display: block; margin: -14px -16px 12px; border-bottom: 1px solid var(--line); border-radius: 7px 7px 0 0; overflow: hidden; background: var(--paper); }
+.card .shot img { display: block; width: 100%; height: auto; }
 .card h3 a { text-decoration: none; }
 .card h3 a:hover { text-decoration: underline; }
 .card h3 .kai { font-size: 1.15rem; }

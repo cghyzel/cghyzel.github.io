@@ -22,6 +22,7 @@ favicon.svg       monogram favicon (R-23)
 .gitignore        ignores *.pdf (resume PDFs are printed on demand)
 .nojekyll         serve files as-is
 google1c2a97b813082d48.html  Google Search Console ownership check; keep it, or Search Console loses access
+images/           project clips: <name>.gif and a still <name>.png per project (R-50)
 README.md         how to edit
 specs/            this spec
 ```
@@ -33,7 +34,7 @@ body.layout                      grid: 240px sidebar + main at >= 900px; stacked
   main                           max-width 720px (R-46)
     section#about                h1 name, bio (R-30, R-31)
     section#timeline             ol.timeline > li: .when + phase (R-33, R-34)
-    section#projects             heading + pill "All on GitHub"; ul.cards grid (R-03, R-04, R-28, R-29)
+    section#projects             heading + pill "All on GitHub"; ul.cards grid (R-03, R-04, R-28, R-29, R-50)
     section#writing              ul.posts > li: title + .meta (R-05)
     footer.site-footer           ul.social: LinkedIn, GitHub buttons (R-38); © year · Source
 ```
@@ -86,6 +87,9 @@ Dark values switch on `prefers-color-scheme: dark` (R-15). `--link` is a seal-re
 - **Timeline** (`.timeline`): career phases, oldest first (R-33, R-34); grid `8.5rem 1fr`; `.when` in `--mono` `--muted`; stacks on phones.
 - **Card** (`.card`): `--card` bg, 1px `--line` border, 8px radius; `.year` mono, title link, one line, chips, link row
   (`Play · Source`). Hover/focus-within border `--seal`. Grid `repeat(auto-fill, minmax(220px, 1fr))` (R-29).
+  Optional clip on top (`picture.shot`, R-50): flush with the card's top edge, `--line` rule under it. The `<img>` is a
+  400×340 GIF (`loading=lazy`); a `<source media="(prefers-reduced-motion: reduce)">` swaps in the `.png` still.
+  No JavaScript, so it can't pause; the still is the reduced-motion answer.
 - **Post** (`.post`): bold title link, `.meta` mono under it.
 - **Footer buttons** (`.social`, R-38): LinkedIn, GitHub. Rounded `--card` buttons with a `--line` border,
   an 18px inline SVG icon (`aria-hidden`, `currentColor`) and a text label; hover border `--seal`, text `--link`.

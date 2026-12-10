@@ -38,6 +38,7 @@ The decisions behind v1, as they stand. Earlier versions of these choices are in
 | Homepage | Timeline is three career phases, oldest first (R-33, R-34): UGA; professional services from Big Data Consultant to ML Engineer; Solutions Architect and TAM, now Senior Solutions Architect at LinearB | Owner's structure: the arc, not one entry per employer. Wording matches the resume. |
 | Homepage | Feature 每日成语 as the first project; template card for more (R-04) | Other projects come later (T-10). |
 | Homepage | Project cards newest first; Touch Grass Town leads | Added 2026-12-10; 每日成语 stays featured (R-04) but is no longer first. |
+| Homepage | Project cards get a looping GIF clip, with a still for reduced motion (R-50) | GIFs need no JavaScript or video controls; cropped 400×340 copies keep each under 1 MB. The full-height clips are in each game's README. |
 | Writing | Three AWS posts, linked straight to aws.amazon.com, newest first; same list on both pages (R-05) | Clean, permanent URLs. Blog and year from each post's byline (PyDeequ post: Big Data Blog, 2020, not the 2024 resume's 2019). |
 | Resume | Separate `resume.html` with the same look (R-40) | Owner's request. |
 | Resume | Content only from LinkedIn, the 2024 resume, or what the owner states directly; nothing invented (R-49) | A resume must be accurate. |

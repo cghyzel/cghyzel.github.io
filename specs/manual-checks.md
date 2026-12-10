@@ -2,7 +2,7 @@
 
 No build means no test runner: these are checked by hand before each publish. One check per requirement.
 `[x]` pass · `[~]` structure passes, content still a placeholder · `[ ]` not checked yet.
-Last run: 2026-12-09, after the resume page and cleanup (local preview at 1280px, 768px, 375px; dark palette applied by hand). Checks are in ID order; gaps are retired IDs (see the decisions log).
+Last run: 2026-12-10, R-50 added with the project clips (headless Edge at 1280px and 375px, reduced motion emulated); other rows from 2026-12-09 (local preview at 1280px, 768px, 375px; dark palette applied by hand). Checks are in ID order; gaps are retired IDs (see the decisions log).
 Open `index.html` in a browser (light theme, desktop width) unless the check says otherwise.
 
 | ID   | Check | Pass |
@@ -37,3 +37,4 @@ Open `index.html` in a browser (light theme, desktop width) unless the check say
 | R-46 | At 1280px the main column is ≤ 720px, beside the sidebar; at 375px it fills the width with 16px padding. Still true after `document.body.prepend(document.createElement('div'))` (what browser extensions do). | [x] |
 | R-49 | Resume sections in order (experience newest first, education, writing, skills); no locations, Sqrrl marked "Acquired by AWS"; every line traceable to LinkedIn, the 2024 resume or the owner's own words; no certifications. | [x] |
 | R-48 | Both pages: sidebar (top bar on phones) has the name, then Home and Resume links; the current page's link is highlighted (`aria-current=\"page\"`); no section links; no Resume button in the footer. | [x] |
+| R-50 | Each card with a clip shows it flush at the top, with alt text; with reduced motion emulated, the `.png` still shows instead (`currentSrc`). Each clip is under 1 MB. | [x] |
