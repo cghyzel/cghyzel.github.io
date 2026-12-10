@@ -16,7 +16,7 @@ Work top to bottom. A task is done when its checks in `manual-checks.md` pass an
 - [x] T-09 Check the live site and that `/meiri-chengyu/` still loads — R-25
 
 ## Later
-- [ ] T-10 Add the other portfolio projects — R-03
+- [ ] T-10 Add the other portfolio projects — R-03 (Touch Grass Town added 2026-12-10)
 - [ ] T-11 Recheck the PyDeequ download figure before relying on it (13.2M/month on pypistats.org, 2026-12-09)
 
 ## Decisions log
@@ -37,6 +37,7 @@ The decisions behind v1, as they stand. Earlier versions of these choices are in
 | Homepage | No job-title line under the name; bio in the owner's words: "Husband, dad, polyglot, and engineer. Christian. Go Dawgs!" (R-30, R-31) | Owner's choice. |
 | Homepage | Timeline is three career phases, oldest first (R-33, R-34): UGA; professional services from Big Data Consultant to ML Engineer; Solutions Architect and TAM, now Senior Solutions Architect at LinearB | Owner's structure: the arc, not one entry per employer. Wording matches the resume. |
 | Homepage | Feature 每日成语 as the first project; template card for more (R-04) | Other projects come later (T-10). |
+| Homepage | Project cards newest first; Touch Grass Town leads | Added 2026-12-10; 每日成语 stays featured (R-04) but is no longer first. |
 | Writing | Three AWS posts, linked straight to aws.amazon.com, newest first; same list on both pages (R-05) | Clean, permanent URLs. Blog and year from each post's byline (PyDeequ post: Big Data Blog, 2020, not the 2024 resume's 2019). |
 | Resume | Separate `resume.html` with the same look (R-40) | Owner's request. |
 | Resume | Content only from LinkedIn, the 2024 resume, or what the owner states directly; nothing invented (R-49) | A resume must be accurate. |
