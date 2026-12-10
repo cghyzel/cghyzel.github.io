@@ -21,6 +21,7 @@ style.css         all styles
 favicon.svg       monogram favicon (R-23)
 .gitignore        ignores *.pdf (resume PDFs are printed on demand)
 .nojekyll         serve files as-is
+google1c2a97b813082d48.html  Google Search Console ownership check; keep it, or Search Console loses access
 README.md         how to edit
 specs/            this spec
 ```
