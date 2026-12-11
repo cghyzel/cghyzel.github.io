@@ -126,6 +126,7 @@ h3 { font-size: 1.05rem; font-weight: 700; margin: 2px 0 6px; }
 /* resume page (R-40, R-49) */
 .resume-head { padding: 36px 0 4px; }
 .resume-head h1 { margin-bottom: 4px; }
+.resume-head .headline { margin: 0 0 6px; font-size: 1.1rem; }
 .resume-head .meta a { color: var(--muted); font-weight: 400; }
 .job { padding: 10px 0 14px; border-bottom: 1px solid var(--line); break-inside: avoid; }
 .job:last-child { border-bottom: none; }
