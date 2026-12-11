@@ -2,13 +2,12 @@
 
 No build means no test runner: these are checked by hand before each publish. One check per requirement.
 `[x]` pass · `[~]` structure passes, content still a placeholder · `[ ]` not checked yet.
-Last run: 2026-12-10, R-50 added with the project clips (headless Edge at 1280px and 375px, reduced motion emulated); other rows from 2026-12-09 (local preview at 1280px, 768px, 375px; dark palette applied by hand). Checks are in ID order; gaps are retired IDs (see the decisions log).
+Last run: 2026-12-11, projects page added: R-04, R-38, R-51–R-53 rechecked, plus R-13, R-16, R-21–R-23 and R-29 on `projects.html` (headless Edge at 1280px and 375px); R-50 on 2026-12-10; other rows from 2026-12-09 (local preview at 1280px, 768px, 375px; dark palette applied by hand). Checks are in ID order; gaps are retired IDs (see the decisions log).
 Open `index.html` in a browser (light theme, desktop width) unless the check says otherwise.
 
 | ID   | Check | Pass |
 |------|-------|------|
-| R-03 | Every project card has title, one-line description, tech chips, and source link (live link if it has one). | [x] |
-| R-04 | 每日成语 card links to `cghyzel.github.io/meiri-chengyu/` and `github.com/cghyzel/meiri-chengyu`. | [x] |
+| R-04 | On `projects.html`, the 每日成语 card links to `cghyzel.github.io/meiri-chengyu/` and `github.com/cghyzel/meiri-chengyu`. | [x] |
 | R-05 | Every post has title, outlet, year, link. | [x] |
 | R-09 | No link has `target="_blank"` (`grep target= index.html` is empty). | [x] |
 | R-13 | At 375px wide there is no horizontal scrollbar (`document.documentElement.scrollWidth <= 375`). | [x] |
@@ -30,11 +29,13 @@ Open `index.html` in a browser (light theme, desktop width) unless the check say
 | R-31 | Bio under the name is 40 words or fewer. | [x] |
 | R-33 | Timeline has three phases (UGA; professional services to ML engineering; solutions architecture), each with years, a bold name and ≤ 2 sentences; on phones the year sits above the text. | [x] |
 | R-34 | Timeline starts with 2011–2015 and ends with `2021–now`. | [x] |
-| R-38 | Both pages end with the same footer: LinkedIn and GitHub buttons (icon + label, icons `aria-hidden`), then © and Source; no email anywhere (`grep -i mailto *.html` is empty). | [x] |
+| R-38 | Every page ends with the same footer: LinkedIn and GitHub buttons (icon + label, icons `aria-hidden`), then © and Source; no email anywhere (`grep -i mailto *.html` is empty). | [x] |
 | R-40 | `resume.html` exists and looks like the homepage (sidebar, palette, fonts). | [x] |
 | R-43 | `grep -i "mailto\|@\|phone" resume.html` finds no contact details. | [x] |
 | R-44 | Print `resume.html` (Edge headless `--print-to-pdf`, US Letter): no sidebar or footer, black on white, two pages, no section heading left at the bottom of a page. | [x] |
 | R-46 | At 1280px the main column is ≤ 720px, beside the sidebar; at 375px it fills the width with 16px padding. Still true after `document.body.prepend(document.createElement('div'))` (what browser extensions do). | [x] |
 | R-49 | Resume sections in order (experience newest first, education, writing, skills); no locations, Sqrrl marked "Acquired by AWS"; every line traceable to LinkedIn, the 2024 resume or the owner's own words; no certifications. | [x] |
-| R-48 | Both pages: sidebar (top bar on phones) has the name, then Home and Resume links; the current page's link is highlighted (`aria-current=\"page\"`); no section links; no Resume button in the footer. | [x] |
 | R-50 | Each card with a clip shows it flush at the top, with alt text; with reduced motion emulated, the `.png` still shows instead (`currentSrc`). Each clip is under 1 MB. | [x] |
+| R-51 | `projects.html` lists every project, newest first by year; every card has title, one-line description, tech chips, and source link (live link if it has one). | [x] |
+| R-52 | The homepage Projects section has the first four cards of `projects.html` (or all, if fewer), identical and in the same order, and an "All projects" link to `projects.html`. | [x] |
+| R-53 | Every page: sidebar (top bar on phones) has the name, then Home, Projects and Resume links; the current page's link is highlighted (`aria-current="page"`); no section links; no Resume button in the footer. | [x] |

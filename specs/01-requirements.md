@@ -8,8 +8,6 @@ retired IDs.
 Keywords: **THE SITE SHALL** (always), **WHEN** (event), **WHILE** (state), **IF … THEN** (unwanted case).
 
 ## Content
-- **R-03** THE SITE SHALL have a Projects section in which each project shows a title, a one-sentence description,
-  the main technologies, and links to its live site (if any) and its source.
 - **R-04** THE SITE SHALL feature 每日成语 (meiri-chengyu) as a project, linking to
   https://cghyzel.github.io/meiri-chengyu/ and https://github.com/cghyzel/meiri-chengyu.
 - **R-05** THE SITE SHALL have a Writing section listing blog posts, each with title, where it was published,
@@ -22,6 +20,10 @@ Keywords: **THE SITE SHALL** (always), **WHEN** (event), **WHILE** (state), **IF
 - **R-34** THE SITE SHALL list timeline entries oldest first.
 - **R-50** WHERE a project has a demo clip, THE SITE SHALL show it as an animated image at the top of its card, with
   alt text describing what the clip shows; WHILE the visitor prefers reduced motion, a still image instead.
+- **R-51** THE SITE SHALL have a projects page at `/projects.html` listing every project, newest first; each card shows a
+  title, a one-sentence description, the main technologies, and links to its live site (if any) and its source.
+- **R-52** The homepage SHALL have a Projects section showing the four newest projects, newest first, with the same
+  cards as the projects page and a link to it.
 - **R-38** Every page SHALL show the same footer: contact buttons, each with an icon and a text label, for LinkedIn
   (`linkedin.com/in/cghyzel`) and GitHub (`github.com/cghyzel`), then © and a Source link. No email address anywhere
   on the site. No Contact section.
@@ -30,9 +32,9 @@ Keywords: **THE SITE SHALL** (always), **WHEN** (event), **WHILE** (state), **IF
 - **R-13** WHILE the viewport is 375px wide, THE SITE SHALL show all content without horizontal scrolling.
 - **R-29** THE SITE SHALL show project cards in a responsive grid: one column on phones, two or more when there is room.
 - **R-46** THE SITE SHALL keep the content column at most 720px wide (centred on phones; beside the sidebar on wide screens).
-- **R-48** WHILE the viewport is at least 900px wide, each page SHALL show a left sidebar that stays in view while the
-  page scrolls, holding my name (linking to the homepage) and two page links, Home and Resume, with the current page
-  marked; below 900px, the same as a top bar. No links to sections within a page.
+- **R-53** WHILE the viewport is at least 900px wide, each page SHALL show a left sidebar that stays in view while the
+  page scrolls, holding my name (linking to the homepage) and three page links, Home, Projects and Resume, with the
+  current page marked; below 900px, the same as a top bar. No links to sections within a page.
 
 ## Theme
 - **R-14** THE SITE SHALL use the meiri-chengyu palette and typography (values in `02-design.md`).
