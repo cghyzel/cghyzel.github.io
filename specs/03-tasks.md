@@ -16,7 +16,7 @@ Work top to bottom. A task is done when its checks in `manual-checks.md` pass an
 - [x] T-09 Check the live site and that `/meiri-chengyu/` still loads — R-25
 
 ## Later
-- [ ] T-10 Add the other portfolio projects — R-03 (Touch Grass Town added 2026-12-10)
+- [ ] T-10 Add the other portfolio projects — R-03 (Touch Grass Town added 2026-12-10, S&P 500 Filings 2026-12-11)
 - [ ] T-11 Recheck the PyDeequ download figure before relying on it (13.2M/month on pypistats.org, 2026-12-09)
 
 ## Decisions log
