@@ -2,7 +2,7 @@
 
 No build means no test runner: these are checked by hand before each publish. One check per requirement.
 `[x]` pass · `[~]` structure passes, content still a placeholder · `[ ]` not checked yet.
-Last run: 2026-12-11, projects page added: R-04, R-38, R-51–R-53 rechecked, plus R-13, R-16, R-21–R-23 and R-29 on `projects.html` (headless Edge at 1280px and 375px); R-50 on 2026-12-10; other rows from 2026-12-09 (local preview at 1280px, 768px, 375px; dark palette applied by hand). Checks are in ID order; gaps are retired IDs (see the decisions log).
+Last run: 2026-12-11, R-54 publish dates checked; projects page added: R-04, R-38, R-51–R-53 rechecked, plus R-13, R-16, R-21–R-23 and R-29 on `projects.html` (headless Edge at 1280px and 375px); R-50 on 2026-12-10; other rows from 2026-12-09 (local preview at 1280px, 768px, 375px; dark palette applied by hand). Checks are in ID order; gaps are retired IDs (see the decisions log).
 Open `index.html` in a browser (light theme, desktop width) unless the check says otherwise.
 
 | ID   | Check | Pass |
@@ -23,7 +23,6 @@ Open `index.html` in a browser (light theme, desktop width) unless the check say
 | R-23 | Favicon shows in the tab. | [x] |
 | R-24 | Repo has `index.html` at the root of `main`; Pages source is `main` / root; no workflow. | [x] |
 | R-25 | After publishing, `https://cghyzel.github.io/meiri-chengyu/` still loads. | [x] |
-| R-28 | Every project card shows a year. | [x] |
 | R-29 | Cards: one column at 375px, two or more at 768px and 1280px. | [x] |
 | R-30 | Name is the first thing in the main column; no job-title line on the page, in `<title>` or `og:title`. | [x] |
 | R-31 | Bio under the name is 40 words or fewer. | [x] |
@@ -39,3 +38,4 @@ Open `index.html` in a browser (light theme, desktop width) unless the check say
 | R-51 | `projects.html` lists every project, newest first by year; every card has title, one-line description, tech chips, and source link (live link if it has one). | [x] |
 | R-52 | The homepage Projects section has the first four cards of `projects.html` (or all, if fewer), identical and in the same order, and an "All projects" link to `projects.html`. | [x] |
 | R-53 | Every page: sidebar (top bar on phones) has the name, then Home, Projects and Resume links; the current page's link is highlighted (`aria-current="page"`); no section links; no Resume button in the footer. | [x] |
+| R-54 | Every card shows a `YYYY-MM-DD` date in a `<time datetime>` with the same value; dates match the first GitHub Pages deploy (Pacific time); cards are newest first on both pages. | [x] |

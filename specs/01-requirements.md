@@ -13,7 +13,6 @@ Keywords: **THE SITE SHALL** (always), **WHEN** (event), **WHILE** (state), **IF
 - **R-05** THE SITE SHALL have a Writing section listing blog posts, each with title, where it was published,
   year, and a link to the post.
 - **R-09** THE SITE SHALL link every external page with a link that opens in the same tab (no forced new tabs).
-- **R-28** THE SITE SHALL show each project's start year on its card.
 - **R-30** THE SITE SHALL show my name at the top of the main column, with no job-title line.
 - **R-31** THE SITE SHALL show a short bio of at most 40 words below the name.
 - **R-33** THE SITE SHALL have a Timeline section of career phases (not one entry per employer); each entry has a year range, a bold phase name and at most two sentences, with optional links.
@@ -24,6 +23,8 @@ Keywords: **THE SITE SHALL** (always), **WHEN** (event), **WHILE** (state), **IF
   title, a one-sentence description, the main technologies, and links to its live site (if any) and its source.
 - **R-52** The homepage SHALL have a Projects section showing the four newest projects, newest first, with the same
   cards as the projects page and a link to it.
+- **R-54** THE SITE SHALL show each project's publish date on its card in ISO 8601 form (`YYYY-MM-DD`): the day
+  its site first went live, or its repo was made public if it has no site; cards are ordered by this date, newest first.
 - **R-38** Every page SHALL show the same footer: contact buttons, each with an icon and a text label, for LinkedIn
   (`linkedin.com/in/cghyzel`) and GitHub (`github.com/cghyzel`), then © and a Source link. No email address anywhere
   on the site. No Contact section.

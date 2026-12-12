@@ -4,7 +4,7 @@ Work top to bottom. A task is done when its checks in `manual-checks.md` pass an
 
 ## v1 — built 2026-12-09
 - [x] T-01 Spec: `00-vision.md`, `01-requirements.md`, `02-design.md`, this file, `manual-checks.md`
-- [x] T-02 `index.html`: sidebar, About, Timeline, Projects, Writing, footer — R-04, R-05, R-28 – R-34, R-38, R-52, R-53
+- [x] T-02 `index.html`: sidebar, About, Timeline, Projects, Writing, footer — R-04, R-05, R-29 – R-34, R-38, R-52 – R-54
 - [x] T-03 `resume.html`: experience, education, writing, skills — R-40, R-43, R-49
 - [x] T-04 Head: lang, title, description, viewport, Open Graph on both pages — R-21, R-22
 - [x] T-05 `style.css`: palette, type, sidebar layout, components, focus, print — R-13 – R-18, R-29, R-44, R-46
@@ -40,6 +40,7 @@ The decisions behind v1, as they stand. Earlier versions of these choices are in
 | Homepage | Project cards newest first; Touch Grass Town leads | Added 2026-12-10; 每日成语 stays featured (R-04) but is no longer first. |
 | Homepage | Project cards get a looping GIF clip, with a still for reduced motion (R-50) | GIFs need no JavaScript or video controls; cropped 400×340 copies keep each under 1 MB. The full-height clips are in each game's README. |
 | Homepage | Projects page lists every project; the homepage shows only the four newest (R-51, R-52; replace R-03) | Keeps the homepage short as projects pile up. Cards are copied by hand between the two pages (no build step). |
+| Homepage | Cards show the publish date as `YYYY-MM-DD` instead of the year (R-54; replaces R-28) | Several projects launch in the same year, so a full date orders them and shows how recent they are. The date is the first GitHub Pages deploy, in Pacific time. |
 | Writing | Three AWS posts, linked straight to aws.amazon.com, newest first; same list on both pages (R-05) | Clean, permanent URLs. Blog and year from each post's byline (PyDeequ post: Big Data Blog, 2020, not the 2024 resume's 2019). |
 | Resume | Separate `resume.html` with the same look (R-40) | Owner's request. |
 | Resume | Content only from LinkedIn, the 2024 resume, or what the owner states directly; nothing invented (R-49) | A resume must be accurate. |

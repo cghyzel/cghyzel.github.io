@@ -36,7 +36,7 @@ body.layout                      grid: 240px sidebar + main at >= 900px; stacked
     section#about                h1 name, bio (R-30, R-31)
     section#timeline             ol.timeline > li: .when + phase (R-33, R-34)
     section#projects             heading + pill "All projects" → projects.html; ul.cards: the four newest cards,
-                                 copied from projects.html (R-52, R-28, R-29, R-50)
+                                 copied from projects.html (R-52, R-54, R-29, R-50)
     section#writing              ul.posts > li: title + .meta (R-05)
     footer.site-footer           ul.social: LinkedIn, GitHub buttons (R-38); © year · Source
 ```
@@ -46,8 +46,9 @@ body.layout                      grid: 240px sidebar + main at >= 900px; stacked
 body.layout
   header.sidebar                 same as the homepage; Projects marked current (R-53)
   main
-    section#projects             div.section-head (h1 Projects + pill "All on GitHub"), p.bio one-line intro,
-                                 ul.cards: every project, newest first; card titles are h2 here (h3 on the homepage)
+    section#projects             h1 Projects, p.bio one-line intro,
+                                 ul.cards: every project, newest first; card titles are h2 here (h3 on the homepage),
+                                 then p.more: pill "All repositories on GitHub" after the list
     footer.site-footer           same as the homepage (R-38)
 ```
 No build step, so the homepage's four cards are copies of the first four here: add a project here, then copy it to
@@ -99,7 +100,7 @@ Dark values switch on `prefers-color-scheme: dark` (R-15). `--link` is a seal-re
   underline until hover.
 - **Pill** (`.pill`): small rounded bordered link beside a section heading, .8rem.
 - **Timeline** (`.timeline`): career phases, oldest first (R-33, R-34); grid `8.5rem 1fr`; `.when` in `--mono` `--muted`; stacks on phones.
-- **Card** (`.card`): `--card` bg, 1px `--line` border, 8px radius; `.year` mono, title link, one line, chips, link row
+- **Card** (`.card`): `--card` bg, 1px `--line` border, 8px radius; publish date (`time.date`, `YYYY-MM-DD`, mono, R-54), title link, one line, chips, link row
   (`Play · Source`). Hover/focus-within border `--seal`. Grid `repeat(auto-fill, minmax(220px, 1fr))` (R-29).
   Optional clip on top (`picture.shot`, R-50): flush with the card's top edge, `--line` rule under it. The `<img>` is a
   400×340 GIF (`loading=lazy`); a `<source media="(prefers-reduced-motion: reduce)">` swaps in the `.png` still.
