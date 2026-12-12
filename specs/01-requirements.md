@@ -24,7 +24,8 @@ Keywords: **THE SITE SHALL** (always), **WHEN** (event), **WHILE** (state), **IF
 - **R-52** The homepage SHALL have a Projects section showing the four newest projects, newest first, with the same
   cards as the projects page and a link to it.
 - **R-54** THE SITE SHALL show each project's publish date on its card in ISO 8601 form (`YYYY-MM-DD`): the day
-  its site first went live, or its repo was made public if it has no site; cards are ordered by this date, newest first.
+  it launched (its site first went live, or, if it says its own launch date, that day; its repo going public if it
+  has no site); cards are ordered by this date, newest first.
 - **R-38** Every page SHALL show the same footer: contact buttons, each with an icon and a text label, for LinkedIn
   (`linkedin.com/in/cghyzel`) and GitHub (`github.com/cghyzel`), then © and a Source link. No email address anywhere
   on the site. No Contact section.
