@@ -2,7 +2,7 @@
 
 No build means no test runner: these are checked by hand before each publish. One check per requirement.
 `[x]` pass · `[~]` structure passes, content still a placeholder · `[ ]` not checked yet.
-Last run: 2026-12-12, Discord Chat Summary card added: R-51, R-52, R-54 rechecked; 2026-12-11, R-54 publish dates checked; projects page added: R-04, R-38, R-51–R-53 rechecked, plus R-13, R-16, R-21–R-23 and R-29 on `projects.html` (headless Edge at 1280px and 375px); R-50 on 2026-12-10; other rows from 2026-12-09 (local preview at 1280px, 768px, 375px; dark palette applied by hand). Checks are in ID order; gaps are retired IDs (see the decisions log).
+Last run: 2026-12-22, Layoff Layover card added: R-13, R-19, R-51, R-52, R-54 rechecked; 2026-12-12, Discord Chat Summary card added: R-51, R-52, R-54 rechecked; 2026-12-11, R-54 publish dates checked; projects page added: R-04, R-38, R-51–R-53 rechecked, plus R-13, R-16, R-21–R-23 and R-29 on `projects.html` (headless Edge at 1280px and 375px); R-50 on 2026-12-10; other rows from 2026-12-09 (local preview at 1280px, 768px, 375px; dark palette applied by hand). Checks are in ID order; gaps are retired IDs (see the decisions log).
 Open `index.html` in a browser (light theme, desktop width) unless the check says otherwise.
 
 | ID   | Check | Pass |
