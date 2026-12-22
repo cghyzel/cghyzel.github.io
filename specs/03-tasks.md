@@ -35,7 +35,7 @@ The decisions behind v1, as they stand. Earlier versions of these choices are in
 | Layout | Same footer on every page: LinkedIn and GitHub buttons, © and Source (R-38) | Owner's request. |
 | Privacy | No email, phone number or street address anywhere on the site (R-38, R-43); the 2024 resume's contact details are not used | Avoids spam; LinkedIn lets people reach the owner. |
 | Homepage | No job-title line under the name; bio: "I help engineering teams adopt AI and measure its impact at LinearB. Before that, Starburst and AWS, where I started PyDeequ. Husband, dad, polyglot, and engineer. Christian. Go Dawgs!" (R-30, R-31) | Owner's choice; work sentences added 2026-12-22 so searches and visitors see the work. |
-| Homepage | Timeline is three career phases, oldest first (R-33, R-34): UGA; professional services from Big Data Consultant to ML Engineer; Solutions Architect and TAM, now Senior Solutions Architect at LinearB | Owner's structure: the arc, not one entry per employer. Wording matches the resume. |
+| Homepage | Timeline is three career phases, oldest first (R-33, R-34): UGA; professional services from Big Data Consultant to ML Engineer; solutions architecture and customer success at Starburst and LinearB, with both LinearB titles | Owner's structure: the arc, not one entry per employer. Wording matches the resume. |
 | Homepage | Feature 每日成语 as the first project; template card for more (R-04) | Other projects come later (T-10). |
 | Homepage | Project cards newest first; Touch Grass Town leads | Added 2026-12-10; 每日成语 stays featured (R-04) but is no longer first. |
 | Homepage | Project cards get a looping GIF clip, with a still for reduced motion (R-50) | GIFs need no JavaScript or video controls; cropped 400×340 copies keep each under 1 MB. The full-height clips are in each game's README. |
@@ -46,7 +46,7 @@ The decisions behind v1, as they stand. Earlier versions of these choices are in
 | Resume | Separate `resume.html` with the same look (R-40) | Owner's request. |
 | Resume | Content only from LinkedIn, the 2024 resume, or what the owner states directly; nothing invented (R-49) | A resume must be accurate. |
 | Resume | No locations; Sqrrl marked "Acquired by AWS" (R-49) | Owner's choice. |
-| Resume | Titles: LinearB "Senior Solutions Architect" (from spring 2026) and "Senior Customer Success Manager and Tech Lead" (Sep 2024 to spring 2026), both shown so dates hold up in a background check; Starburst's two titles on one line; Teradata "Big Data Consultant"; Sqrrl and AWS titles from the 2024 resume | Owner's choices; LinearB matches the homepage. |
+| Resume | Titles: LinearB "Senior Solutions Architect" (from Mar 2026) and "Senior Customer Success Manager and Tech Lead" (Sep 2024 to Mar 2026), each with its own bullets, both shown so dates hold up in a background check; Starburst's two titles on one line; Teradata "Big Data Consultant"; Sqrrl and AWS titles from the 2024 resume | Owner's choices; LinearB matches the homepage. |
 | Resume | LinearB bullets give no revenue figures, customer names or churn details | Current employer: its business numbers stay private. |
 | Resume | Metrics kept: Starburst NPS above 65 and $5M ARR expansion; PyDeequ "more than 10 million downloads a month" (12.0M on pypistats.org, 2026-12-22; rounded down so it stays true) | Owner's choice. The 2024 resume's "AAR" read as ARR. |
 | Resume | Awards: LinearB Customer Dedication Award (2026); Starburst TAM of the Year (2023) | Stated by the owner. Worded differently so they don't read as a template. |
