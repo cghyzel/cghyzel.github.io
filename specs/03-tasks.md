@@ -17,7 +17,7 @@ Work top to bottom. A task is done when its checks in `manual-checks.md` pass an
 
 ## Later
 - [ ] T-10 Add the other portfolio projects — R-51 (Touch Grass Town added 2026-12-10, S&P 500 Filings 2026-12-11, Simple Monthly Budget 2026-12-11, Discord Chat Summary 2026-12-12, Layoff Layover 2026-12-22)
-- [ ] T-11 Recheck the PyDeequ download figure before relying on it (13.2M/month on pypistats.org, 2026-12-09)
+- [x] T-11 Recheck the PyDeequ download figure (12.0M/month on pypistats.org, 2026-12-22; the resume says "more than 10 million")
 
 ## Decisions log
 The decisions behind v1, as they stand. Earlier versions of these choices are in the git history from v1 on.
@@ -34,7 +34,7 @@ The decisions behind v1, as they stand. Earlier versions of these choices are in
 | Layout | Sidebar and main are pinned to their grid cells | Fix after launch: in Chrome, an extension injecting an element into `<body>` pushed the text one screen down. |
 | Layout | Same footer on every page: LinkedIn and GitHub buttons, © and Source (R-38) | Owner's request. |
 | Privacy | No email, phone number or street address anywhere on the site (R-38, R-43); the 2024 resume's contact details are not used | Avoids spam; LinkedIn lets people reach the owner. |
-| Homepage | No job-title line under the name; bio: "Husband, dad, polyglot, and engineer. I help engineering teams adopt AI and measure its impact at LinearB. Before that, Starburst and AWS, where I led development of PyDeequ. Christian. Go Dawgs!" (R-30, R-31) | Owner's choice; work sentences added 2026-12-22 so searches and visitors see the work. |
+| Homepage | No job-title line under the name; bio: "I help engineering teams adopt AI and measure its impact at LinearB. Before that, Starburst and AWS, where I started PyDeequ. Husband, dad, polyglot, and engineer. Christian. Go Dawgs!" (R-30, R-31) | Owner's choice; work sentences added 2026-12-22 so searches and visitors see the work. |
 | Homepage | Timeline is three career phases, oldest first (R-33, R-34): UGA; professional services from Big Data Consultant to ML Engineer; Solutions Architect and TAM, now Senior Solutions Architect at LinearB | Owner's structure: the arc, not one entry per employer. Wording matches the resume. |
 | Homepage | Feature 每日成语 as the first project; template card for more (R-04) | Other projects come later (T-10). |
 | Homepage | Project cards newest first; Touch Grass Town leads | Added 2026-12-10; 每日成语 stays featured (R-04) but is no longer first. |
@@ -46,8 +46,9 @@ The decisions behind v1, as they stand. Earlier versions of these choices are in
 | Resume | Separate `resume.html` with the same look (R-40) | Owner's request. |
 | Resume | Content only from LinkedIn, the 2024 resume, or what the owner states directly; nothing invented (R-49) | A resume must be accurate. |
 | Resume | No locations; Sqrrl marked "Acquired by AWS" (R-49) | Owner's choice. |
-| Resume | Titles: LinearB "Senior Solutions Architect" (from Sep 2024; the earlier CSM title dropped); Starburst's two titles on one line; Teradata "Big Data Consultant"; Sqrrl and AWS titles from the 2024 resume | Owner's choices; LinearB matches the homepage. |
-| Resume | Metrics kept: Starburst NPS above 65 and $5M ARR expansion; PyDeequ "more than 13 million downloads a month" (pypistats.org, 2026-12-09) | Owner's choice. The 2024 resume's "AAR" read as ARR. |
+| Resume | Titles: LinearB "Senior Solutions Architect" (from spring 2026) and "Senior Customer Success Manager and Tech Lead" (Sep 2024 to spring 2026), both shown so dates hold up in a background check; Starburst's two titles on one line; Teradata "Big Data Consultant"; Sqrrl and AWS titles from the 2024 resume | Owner's choices; LinearB matches the homepage. |
+| Resume | LinearB bullets give no revenue figures, customer names or churn details | Current employer: its business numbers stay private. |
+| Resume | Metrics kept: Starburst NPS above 65 and $5M ARR expansion; PyDeequ "more than 10 million downloads a month" (12.0M on pypistats.org, 2026-12-22; rounded down so it stays true) | Owner's choice. The 2024 resume's "AAR" read as ARR. |
 | Resume | Awards: LinearB Customer Dedication Award (2026); Starburst TAM of the Year (2023) | Stated by the owner. Worded differently so they don't read as a template. |
 | Resume | No certifications | AWS certifications expire after three years; list them only once confirmed current. |
 | Resume | Skills: Languages (Python, Java, SQL, Bash, Rust); nine Areas, current focus first, ending with Mentorship | Trimmed from 15 to keep it readable; AI and Spec-Driven Development are backed by a LinearB bullet. |
