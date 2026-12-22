@@ -49,7 +49,7 @@ body.layout                      grid: 240px sidebar + main at >= 900px; stacked
 body.layout
   header.sidebar                 same as the homepage; Projects marked current (R-53)
   main
-    section#projects             h1 Projects, p.bio one-line intro,
+    section#projects             h1 Projects (no intro line),
                                  ul.cards: every project, newest first; card titles are h2 here (h3 on the homepage),
                                  then p.more: pill "All repositories on GitHub" after the list
     footer.site-footer           same as the homepage (R-38)
