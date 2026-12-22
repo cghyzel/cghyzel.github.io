@@ -11,6 +11,7 @@ no JavaScript. Edit a file, commit, and the site updates in a minute or two.
 - `style.css` — all styles, including the print layout (palette shared with [每日成语](https://github.com/cghyzel/meiri-chengyu);
   layout inspired by [taniarascia.com](https://www.taniarascia.com/)).
 - `favicon.svg` — tab icon.
+- `robots.txt`, `sitemap.xml`, `sitemap-pages.xml` — tell search engines what to read.
 - `images/` — project clips for the cards (a `.gif` and a still `.png` per project).
 - `specs/` — vision, requirements, design, tasks and the decisions log.
 
@@ -22,6 +23,7 @@ There's no build step to share them, so **edit the sidebar and footer in every p
 - **Project:** copy the commented `<li class="card">` template to the top of the list in `projects.html`. Then copy
   the finished card to the top of `#projects` in `index.html` and delete the homepage's fifth card, so the homepage
   keeps the four newest (R-52).
+  If it has a live site, add its URL to `sitemap-pages.xml` (or its own sitemap to `sitemap.xml`).
 - **Post:** copy a `<li class="post">` in `#writing` in **both** `index.html` and `resume.html`.
 - **Resume role:** in `resume.html`, copy a `.role` (same company) or a whole `.job` (new company), newest first.
 - **Skills:** the Languages and Areas lists at the end of `resume.html`.

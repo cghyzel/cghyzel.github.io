@@ -53,6 +53,8 @@ Keywords: **THE SITE SHALL** (always), **WHEN** (event), **WHILE** (state), **IF
 - **R-21** THE SITE SHALL set `lang`, a page title, a meta description and a viewport tag.
 - **R-22** THE SITE SHALL set Open Graph title, description, URL and type so shared links preview well.
 - **R-23** THE SITE SHALL have a favicon.
+- **R-55** Every page SHALL name its canonical URL, and THE SITE SHALL have a `robots.txt` pointing to a `sitemap.xml`
+  that leads search engines to every page and live project under this domain.
 
 ## Hosting
 - **R-24** THE SITE SHALL be served by GitHub Pages from the `main` branch root of `cghyzel/cghyzel.github.io`, with no build step.

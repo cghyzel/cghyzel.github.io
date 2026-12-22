@@ -22,6 +22,9 @@ style.css         all styles
 favicon.svg       monogram favicon (R-23)
 .gitignore        ignores *.pdf (resume PDFs are printed on demand)
 .nojekyll         serve files as-is
+robots.txt        allows all crawlers; points to sitemap.xml (R-55)
+sitemap.xml       index of the sitemaps below and in project repos (R-55)
+sitemap-pages.xml this site's pages and one-page projects (R-55)
 google1c2a97b813082d48.html  Google Search Console ownership check; keep it, or Search Console loses access
 images/           project clips: <name>.gif and a still <name>.png per project (R-50)
 README.md         how to edit
