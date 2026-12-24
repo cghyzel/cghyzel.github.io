@@ -34,7 +34,7 @@ The decisions behind v1, as they stand. Earlier versions of these choices are in
 | Layout | Sidebar and main are pinned to their grid cells | Fix after launch: in Chrome, an extension injecting an element into `<body>` pushed the text one screen down. |
 | Layout | Same footer on every page: LinkedIn and GitHub buttons, © and Source (R-38) | Owner's request. |
 | Privacy | No email, phone number or street address anywhere on the site (R-38, R-43); the 2024 resume's contact details are not used | Avoids spam; LinkedIn lets people reach the owner. |
-| Homepage | No job-title line under the name; bio: "I help engineering teams adopt AI and measure its impact at LinearB. Before that, Starburst and AWS, where I started PyDeequ. Husband, dad, polyglot, and engineer. Christian. Go Dawgs!" (R-30, R-31) | Owner's choice; work sentences added 2026-12-22 so searches and visitors see the work. |
+| Homepage | No job-title line under the name; bio: "Husband, dad, polyglot, and engineer. Christian. Go Dawgs!" (owner restored the original, 2026-12-23) (R-30, R-31) | Owner's choice. |
 | Homepage | Timeline is three career phases, oldest first (R-33, R-34): UGA; professional services from Big Data Consultant to ML Engineer; solutions architecture and customer success at Starburst and LinearB, with both LinearB titles | Owner's structure: the arc, not one entry per employer. Wording matches the resume. |
 | Homepage | Feature 每日成语 as the first project; template card for more (R-04) | Other projects come later (T-10). |
 | Homepage | Project cards newest first; Touch Grass Town leads | Added 2026-12-10; 每日成语 stays featured (R-04) but is no longer first. |
